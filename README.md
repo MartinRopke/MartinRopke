@@ -14,7 +14,10 @@ I build AI agents and LLM tools for the engineers who test next-generation GPUs 
 
 ### Projects
 
-| | |
-| --- | --- |
-| **[calisthenics-rr](https://github.com/MartinRopke/calisthenics-rr)** | A workout app I built because I didn't like the existing ones. Claude Code writes the code inside hooks, tests and CI that check its work, and I review every pull request.<br><sub>TypeScript · React · Vitest · Playwright · Stryker · GitHub Actions</sub> |
-| **[esp32-unsupervised-nilm](https://github.com/MartinRopke/esp32-unsupervised-nilm)** | ESP32 firmware that finds which home appliances are running from a single current sensor, without labeled data. It came from my MBA thesis.<br><sub>C++17 · ESP32 · PlatformIO · DBSCAN · Python</sub> |
+**[calisthenics-rr](https://github.com/MartinRopke/calisthenics-rr)**<br>
+A workout app I built because I didn't like the existing ones. Claude Code writes the code inside hooks, tests and CI that check its work, and I review every pull request.<br>
+<sub>TypeScript · React · Vitest · Playwright · Stryker · GitHub Actions</sub>
+
+**[esp32-unsupervised-nilm](https://github.com/MartinRopke/esp32-unsupervised-nilm)**<br>
+ESP32 firmware that finds which home appliances are running from a single current sensor, without labeled data. It came from my MBA thesis.<br>
+<sub>C++17 · ESP32 · PlatformIO · DBSCAN · Python</sub>
