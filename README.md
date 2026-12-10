@@ -18,11 +18,3 @@ I build AI agents and LLM tools for the engineers who test next-generation GPUs 
 | --- | --- |
 | **[calisthenics-rr](https://github.com/MartinRopke/calisthenics-rr)** | A workout app I built because I didn't like the existing ones. Claude Code writes the code inside hooks, tests and CI that check its work, and I review every pull request.<br><sub>TypeScript · React · Vitest · Playwright · Stryker · GitHub Actions</sub> |
 | **[esp32-unsupervised-nilm](https://github.com/MartinRopke/esp32-unsupervised-nilm)** | ESP32 firmware that finds which home appliances are running from a single current sensor, without labeled data. It came from my MBA thesis.<br><sub>C++17 · ESP32 · PlatformIO · DBSCAN · Python</sub> |
-
-### How I build with agents
-
-- Rules go where a tool can check them: permissions, hooks, tests and CI. Written instructions are for what needs judgment.
-- Code computes the numbers, and the LLM writes the text.
-- Every change goes through tests and a pull request that a person reviews.
-
-<sub>Most of my work is in private repositories at work.</sub>
